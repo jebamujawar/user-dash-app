@@ -7,6 +7,9 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+app.use(cors({ origin: "https://your-frontend.github.io" }));
+
+
 // Routes
 app.use("/auth", require("./routes/auth"));
 app.use("/users", require("./routes/users"));
